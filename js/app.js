@@ -474,10 +474,7 @@
           caption: "Presenting ScamCheck at the hackathon.",
         },
       ],
-      evidence: [
-        { label: "Live demo: hk1.quvo.pro", url: "http://hk1.quvo.pro:15640/" },
-        { label: "Repository", url: null },
-      ],
+      evidence: [{ label: "Live demo: hk1.quvo.pro", url: "http://hk1.quvo.pro:15640/" }],
       metrics: [],
       related: ["fct-scam", "fct", "smartwaste"],
       story: {
