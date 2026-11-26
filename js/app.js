@@ -1271,14 +1271,14 @@
       ],
       media: [
         {
-          src: "img/ha-trailer.webp?v=5fb5a062",
+          src: "img/ha-trailer.webp?v=7a830c96",
           w: 1600,
           h: 1000,
           ratio: "16/10",
           type: "photo",
           href: "https://www.instagram.com/p/DfpL2SOtYv0/",
-          alt: "Title card for our house’s văn nghệ trailer, with a play button. The trailer itself plays on Instagram.",
-          caption: "Văn nghệ House trailer: I filmed it and wrote the caption.",
+          alt: "Title card for the trailer of Mây ôm biển cả, our house’s performance on 13 November 2026, with a play button. The trailer itself plays on Instagram.",
+          caption: "Mây ôm biển cả trailer: I filmed it and wrote the caption.",
         },
       ],
       evidence: [
@@ -1299,7 +1299,7 @@
       kind: "Video",
       title: "Video storytelling",
       aliases: ["video"],
-      summary: "The trailer for our house’s văn nghệ. I filmed it and wrote the caption.",
+      summary: "The trailer for Mây ôm biển cả, our house’s performance. I filmed it and wrote the caption.",
       role: "Filming · caption",
       tags: [
         "video",
@@ -1313,19 +1313,19 @@
         "House Adventure",
       ],
       sections: [
-        ["For", "Our house’s văn nghệ"],
+        ["For", "Mây ôm biển cả · 13.11.2026"],
         ["My role", "Filming and the caption"],
         ["A choice I made", G("One filming choice.")],
       ],
       media: [
         {
-          src: "img/ha-trailer.webp?v=5fb5a062",
+          src: "img/ha-trailer.webp?v=7a830c96",
           w: 1600,
           h: 1000,
           ratio: "16/10",
           type: "photo",
           href: "https://www.instagram.com/p/DfpL2SOtYv0/",
-          alt: "Title card for our house’s văn nghệ trailer, with a play button. The trailer itself plays on Instagram.",
+          alt: "Title card for the trailer of Mây ôm biển cả, our house’s performance on 13 November 2026, with a play button. The trailer itself plays on Instagram.",
           caption: "Tap to watch the trailer on Instagram.",
         },
       ],
@@ -1377,18 +1377,29 @@
       id: "media-scripts",
       cat: "media",
       kind: "Writing",
-      title: "Scripts & storyboards",
-      aliases: ["scripts", "storyboard"],
-      summary: "The writing behind our pieces.",
+      title: "Captions & scripts",
+      aliases: ["scripts", "storyboard", "captions", "may om bien ca"],
+      summary: "The caption I wrote for our trailer: two characters, one question.",
       role: "Writer",
-      tags: ["scripts", "writing", "storyboard", "storytelling", "video", "media", "caption"],
+      tags: ["scripts", "writing", "caption", "storytelling", "video", "media", "instagram", "Vietnamese"],
       sections: [
-        ["For", G("Which piece?")],
-        ["My role", G("Script, storyboard or caption?")],
-        ["A choice I made", G("One choice about structure or audience.")],
+        ["For", "Mây ôm biển cả trailer"],
+        ["My role", "Caption"],
+        ["A choice I made", G("One choice about the words or the question at the end.")],
       ],
-      media: [{ label: "Script or storyboard page", ratio: "4/3", type: "scan" }],
-      evidence: [],
+      media: [
+        {
+          src: "img/ha-caption.webp?v=bf2ded95",
+          w: 1600,
+          h: 1000,
+          ratio: "16/10",
+          type: "photo",
+          href: "https://www.instagram.com/p/DfpL2SOtYv0/",
+          alt: "The Instagram caption I wrote for the trailer of Mây ôm biển cả: “Giữa những con sóng nối tiếp nhau, có những yêu thương vẫn âm thầm ở lại, dẫu thời gian có trôi qua và biển cả chẳng bao giờ ngừng chuyển động. Liệu sau những mất mát và tổn thương, Mây và Hải có thể tìm lại điểm tựa của mình? Hay chính trong những khoảnh khắc mong manh nhất, ta mới hiểu được ý nghĩa thật sự của hai chữ ‘yêu thương’?”",
+          caption: "The caption, as posted with the trailer. Written in Vietnamese.",
+        },
+      ],
+      evidence: [{ label: "See the post on Instagram", url: "https://www.instagram.com/p/DfpL2SOtYv0/" }],
       metrics: [],
       related: ["media-video", "debate"],
     },
@@ -3407,15 +3418,15 @@
     </section>
     <section class="rm-sec" aria-labelledby="st-stage"><h2 class="rm-h" id="st-stage">On stage, through my lens</h2>
       <div class="film">
-        <a class="fm fm-play" href="https://www.instagram.com/p/DfpL2SOtYv0/" target="_blank" rel="noopener"><div class="fm-b"><img src="img/ha-trailer.webp?v=5fb5a062" width="1600" height="1000" alt="Title card for our house’s văn nghệ trailer, with a play button. The trailer itself plays on Instagram." loading="lazy" decoding="async"></div><span class="fm-cap">Văn nghệ House trailer · 🎥 + ✍️ me · Instagram ↗</span></a>
+        <a class="fm fm-play" href="https://www.instagram.com/p/DfpL2SOtYv0/" target="_blank" rel="noopener"><div class="fm-b"><img src="img/ha-trailer.webp?v=7a830c96" width="1600" height="1000" alt="Title card for the trailer of Mây ôm biển cả, our house’s performance on 13 November 2026, with a play button. The trailer itself plays on Instagram." loading="lazy" decoding="async"></div><span class="fm-cap">Mây ôm biển cả · trailer · 🎥 + ✍️ me ↗</span></a>
         ${frame({ src: "img/ha-vannghe.webp?v=9eacff3a", w: 1600, h: 1066, alt: "Class A07 on stage at the school’s Hội thi Văn nghệ, in matching black A7 jerseys, holding up hand-painted signs reading “A07 chúc mừng 20/11” while a student plays guitar.", cap: "Hội thi Văn nghệ · 20/11 · 📷 me" })}
         ${frame({ src: "img/ha-stage.webp?v=80037d99", w: 1600, h: 1066, alt: "Students in white uniforms on stage at Văn nghệ Family, Lawrence S. Ting School, throwing colourful scarves into the air and cheering.", cap: "Văn nghệ Family · 📷 me" })}
       </div>
     </section>
     <section class="rm-sec" aria-labelledby="st-more"><h2 class="rm-h" id="st-more">More from the studio</h2>
       <div class="rgrid">
-        ${rcard("media-video", { k: "Video", line: "A trailer I filmed and captioned.", img: ["img/ha-trailer.webp?v=5fb5a062", 1600, 1000, ""] })}
-        ${rcard("media-scripts", { k: "Writing", line: "Scripts and storyboards behind our pieces.", slot: ["scan", "A script or storyboard page"] })}
+        ${rcard("media-video", { k: "Video", line: "A trailer I filmed and captioned.", img: ["img/ha-trailer.webp?v=7a830c96", 1600, 1000, ""] })}
+        ${rcard("media-scripts", { k: "Writing", line: "The caption I wrote for our trailer.", img: ["img/ha-caption.webp?v=bf2ded95", 1600, 1000, ""] })}
       </div>
     </section>
     ${whereNext([], "media")}
