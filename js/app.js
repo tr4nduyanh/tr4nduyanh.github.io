@@ -3434,6 +3434,7 @@
       <div class="rgrid">
         ${rcard("media-video", { k: "Video", line: "A trailer I filmed and captioned.", img: ["img/ha-trailer.webp?v=7a830c96", 1600, 1000, ""] })}
         ${rcard("media-scripts", { k: "Writing", line: "The caption I wrote for our trailer.", img: ["img/ha-caption.webp?v=bf2ded95", 1600, 1000, ""] })}
+        ${rcard("media-photo", { k: "Photography", line: "Our stage events, through my lens.", img: ["img/ha-stage.webp?v=80037d99", 1600, 1066, ""] })}
       </div>
     </section>
     ${whereNext([], "media")}
@@ -5577,7 +5578,9 @@ ${ESCP(it.summary)}${ms.length ? "\n" + ms.map((m) => `<span class="ok">${ESCP(m
     }
     if (document.startViewTransition) {
       try {
-        document.startViewTransition(go);
+        const t = document.startViewTransition(go);
+        // A newer page change can cut this one short; that is expected, not an error.
+        [t.ready, t.finished, t.updateCallbackDone].forEach((pr) => pr && pr.catch(() => {}));
         return;
       } catch (e) {}
     }
@@ -5588,6 +5591,13 @@ ${ESCP(it.summary)}${ms.length ? "\n" + ms.map((m) => `<span class="ok">${ESCP(m
     m.classList.add("pg-in");
   }
   window.addEventListener("hashchange", pageChange);
+  // The skip link jumps to the page's heading without changing the route.
+  $("#skip").addEventListener("click", (e) => {
+    e.preventDefault();
+    const t = $("#main-h") || $("#main");
+    t.focus();
+    t.scrollIntoView({ block: "start" });
+  });
   $("#ck-input").addEventListener("input", () => {
     ckAct = 0;
     ckDraw();
