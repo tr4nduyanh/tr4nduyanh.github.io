@@ -1064,7 +1064,7 @@
           "Fundraising",
           "I co-managed “Colors of the Pitch”, a football event with 10 teams and 1,000+ spectators in total. It was part of wider fundraising that raised about VND 70 million in net proceeds for workshops and partner support.",
         ],
-        ["What I learned", G("Add a short reflection in your own words.")],
+        ["What I learned", "Creativity is what makes you, you."],
       ],
       media: [
         {
@@ -1184,7 +1184,7 @@
         ["How it works", "We each pick a topic and teach it"],
         ["Level", "Beyond the school curriculum"],
         ["Also", "Olympiad prep: IMOCSEA · IMC"],
-        ["Learned", G("One line in your own words.")],
+        ["Learned", "Each person’s solution is a different piece of the same puzzle."],
       ],
       media: [
         {
@@ -3941,6 +3941,7 @@
           <li><span class="nmp-ic">${icon("i-spark")}</span><b>Design</b><span>Co-develop the STEAM activities</span></li>
           <li><span class="nmp-ic">${icon("i-room")}</span><b>People</b><span>Coordinate 20+ volunteers: facilitation, materials, timing</span></li>
           <li><span class="nmp-ic">${icon("i-cal")}</span><b>Record</b><span>Keep our journal in <a href="#together">Together!</a></span></li>
+          <li><span class="nmp-ic">${icon("i-bulb")}</span><b>Learned</b><span>Creativity is what makes you, you.</span></li>
         </ul>
         ${zimg(PH.team)}
       </div>
