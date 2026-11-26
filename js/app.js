@@ -1277,7 +1277,7 @@
         ["My role", "Head of External Relations"],
         ["Team", "~15 people"],
         ["Tools", "DaVinci Resolve · Photoshop"],
-        ["A choice I made", G("One line on what to cover or how.")],
+        ["A choice I made", "Every piece should look like us, not a copy of someone else’s."],
       ],
       media: [
         {
@@ -1356,7 +1356,7 @@
       sections: [
         ["Events", "Hội thi Văn nghệ · Văn nghệ Family"],
         ["My role", "Photographer"],
-        ["A choice I made", G("One framing or timing choice.")],
+        ["A choice I made", "Put myself in every shot: my own angle, not a copy."],
       ],
       media: [
         {
