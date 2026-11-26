@@ -8822,6 +8822,98 @@ dialog::backdrop {
   outline: 3px solid #9ee0bb;
   outline-offset: 3px;
 }
+.tb-links a {
+  white-space: nowrap;
+}
+/* --- Phone top bar: logo, search, theme and one menu button --- */
+.tb-ic,
+.rooms .tb-extra,
+.rooms .tb-sep {
+  display: none;
+}
+@media (max-width: 760px) {
+  .topbar .tb-row {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .topbar .tb-row .sb {
+    display: none;
+  }
+  .topbar .tb-links {
+    margin-left: auto;
+    align-items: center;
+    gap: 6px;
+  }
+  .topbar .tb-links > a {
+    display: none;
+  }
+  .tb-ic {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--line-2);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+    padding: 0;
+  }
+  .tb-ic svg {
+    width: 18px;
+    height: 18px;
+  }
+  .tb-menu span {
+    display: grid;
+    gap: 4px;
+    width: 16px;
+  }
+  .tb-menu i {
+    display: block;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition:
+      transform 0.25s,
+      opacity 0.2s;
+  }
+  .topbar.open .tb-menu i:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+  .topbar.open .tb-menu i:nth-child(2) {
+    opacity: 0;
+  }
+  .topbar.open .tb-menu i:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+  .topbar .rooms {
+    display: none;
+  }
+  .topbar.open .rooms {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    margin-top: 0;
+    padding-bottom: 12px;
+  }
+  .topbar .rooms .tb-extra {
+    display: inline-flex;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .topbar .rooms .tb-sep {
+    grid-column: 1/-1;
+    height: 1px;
+    background: var(--line);
+    margin: 4px 0;
+  }
+}
+.vs-tool-row {
+  margin-top: 16px;
+}
+.vs-tool-row .deep-btn {
+  margin-top: 0;
+}
 /* --- Bee screen --- */
 .bz {
   margin: 24px 0 0;

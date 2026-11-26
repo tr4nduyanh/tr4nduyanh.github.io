@@ -990,7 +990,7 @@
       title: "V-SWAP: Vietnam Smart Waste Adaptation and Prioritization Framework",
       aliases: ["v-swap", "vswap", "v swap"],
       summary:
-        "My proposed framework that organises implementation conditions around four decision options: Study, Pilot, Scale, and Reject. Conceptual; not yet field-validated.",
+        "My proposed framework that organises implementation conditions around four decision options: investigate further, pilot, scale or decline. Conceptual; not yet field-validated.",
       role: "Proposed by me",
       tags: [
         "V-SWAP",
@@ -1992,10 +1992,10 @@
       <a class="mini-mark" href="#home" aria-label="Behind the screen, home">Duy Anh${turtle()}</a>
       ${searchBox("sm")}
       <nav class="tb-links" aria-label="Site">
-        <a href="#about">About</a><a href="#home">Behind the screen</a>${PROFILE.cv ? `<a href="${esc(PROFILE.cv.url)}" target="_blank" rel="noopener">CV</a>` : ""}${cmdkBtn()}${lookBtn()}
+        <a href="#about">About</a><a href="#home">Behind the screen</a>${PROFILE.cv ? `<a href="${esc(PROFILE.cv.url)}" target="_blank" rel="noopener">CV</a>` : ""}${cmdkBtn()}<button type="button" class="tb-ic tb-find" data-cmdk aria-label="Search">${icon("i-search")}</button>${lookBtn()}<button type="button" class="tb-ic tb-menu" aria-expanded="false" aria-controls="tb-more" aria-label="Menu" data-tb-menu><span aria-hidden="true"><i></i><i></i><i></i></span></button>
       </nav>
     </div>
-    <nav class="rooms" aria-label="Five places">${ROOMS.map((r) => `<a href="#${r.id}" data-room="${r.cat}"${activeCat === r.cat ? ' aria-current="page"' : ""}><i class="dot"></i>${r.label}</a>`).join("")}</nav>
+    <nav class="rooms" id="tb-more" aria-label="Five places">${ROOMS.map((r) => `<a href="#${r.id}" data-room="${r.cat}"${activeCat === r.cat ? ' aria-current="page"' : ""}><i class="dot"></i>${r.label}</a>`).join("")}<span class="tb-sep" aria-hidden="true"></span><a class="tb-extra" href="#home">Behind the screen</a><a class="tb-extra" href="#about">About</a>${PROFILE.cv ? `<a class="tb-extra" href="${esc(PROFILE.cv.url)}" target="_blank" rel="noopener">CV ↗</a>` : ""}</nav>
   </div></header>`;
   }
 
@@ -2788,6 +2788,7 @@
         </div>
       </div>
       <div id="rx-mount"></div>
+      <p class="vs-tool-row"><a class="deep-btn vs-tool" href="vswap/">Try the full V-SWAP tool · English & Tiếng Việt <span aria-hidden="true">↗</span></a></p>
       ${stats([
         ["40+", "studies reviewed since June 2026"],
         ["6", "conditions examined"],
@@ -3237,8 +3238,8 @@
     },
   ];
   const OUTS = {
-    study: ["Study", "Find out more before committing."],
-    reject: ["Reject", "It doesn’t fit here, for now."],
+    study: ["Investigate further", "Find out more before committing."],
+    reject: ["Decline", "It doesn’t fit here, for now."],
     pilot: ["Pilot", "Test it small and measure."],
     scale: ["Scale", "Expand what has already worked."],
   };
@@ -3257,15 +3258,16 @@
         <li><span class="three-n">1</span><b>The question</b><p>Smart bins, sensors and AI collection routes work in some cities. Would they work here?</p></li>
         <li><span class="three-n">2</span><b>What I did</b><p>A scoping review: mapping published research on AI- and IoT-enabled waste systems and the conditions they depend on.</p></li>
         <li id="vswap-sec" tabindex="-1"><span class="three-n">3</span><b>What I proposed</b><p>V-SWAP, the Vietnam Smart Waste Adaptation and Prioritization Framework. It turns six conditions into one of four decisions.</p>
-          <span class="four"><i>Study</i><i>Pilot</i><i>Scale</i><i>Reject</i></span></li>
+          <span class="four"><i>Investigate further</i><i>Pilot</i><i>Scale</i><i>Decline</i></span></li>
       </ol>
     </section>
     <section class="rm-sec" id="readiness" tabindex="-1" aria-labelledby="rx-h"><h2 class="rm-h" id="rx-h">The framework in action</h2>
       <div id="rx-mount"></div>
+      <p class="vs-tool-row"><a class="deep-btn vs-tool" href="vswap/">Try the full V-SWAP tool · English & Tiếng Việt <span aria-hidden="true">↗</span></a></p>
     </section>
     <section class="rm-sec tight" aria-label="Full research summary">
       <details class="rm-more"><summary>Read the full research summary</summary><div class="rm-more-in">
-        <h3>In plain words</h3><p>Cities elsewhere use sensors, connected bins and AI to plan waste collection. My project reviews published work on these systems and asks what conditions would need to be in place before one could work in Vietnam. From that review I propose V-SWAP, to help decide whether to study, pilot, scale, or reject a system.</p><span class="draft-chip">Draft wording · confirm</span>
+        <h3>In plain words</h3><p>Cities elsewhere use sensors, connected bins and AI to plan waste collection. My project reviews published work on these systems and asks what conditions would need to be in place before one could work in Vietnam. From that review I propose V-SWAP, to help decide whether to investigate further, pilot, scale or decline a system.</p><span class="draft-chip">Draft wording · confirm</span>
         <h3>The research question</h3><p>What does the published literature report about AI- and IoT-enabled smart waste management, and which implementation conditions should shape decisions about adapting it for Vietnam?</p><span class="draft-chip">Draft wording · match to manuscript</span>
         <h3>The approach</h3><p>A scoping review maps the range of existing research on a topic rather than testing one effect. It suits a question where the goal is to see what has been studied, and where the gaps are. Since June 2026, mentored by Dr. Nisha Rawindaran of the University of South Wales, I have reviewed 40+ studies found through Google Scholar, organising their findings, methods and recurring keywords in a literature matrix. I also compared existing decision-support frameworks and studies from developing countries.</p><span class="gap">Add from the manuscript: search dates and inclusion criteria.</span>
         <h3>Reported findings and my own contribution</h3><p>Organising these conditions into a decision framework for Vietnam (V-SWAP) is my own synthesis, not a finding of the reviewed studies.</p><span class="gap">Summarise findings from the evidence table, with citations.</span>
@@ -5591,6 +5593,15 @@ ${ESCP(it.summary)}${ms.length ? "\n" + ms.map((m) => `<span class="ok">${ESCP(m
     m.classList.add("pg-in");
   }
   window.addEventListener("hashchange", pageChange);
+  // Phone menu: one button opens the links and the five rooms.
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tb-menu]");
+    if (!b) return;
+    const bar = b.closest(".topbar");
+    const open = !bar.classList.contains("open");
+    bar.classList.toggle("open", open);
+    b.setAttribute("aria-expanded", String(open));
+  });
   // The skip link jumps to the page's heading without changing the route.
   $("#skip").addEventListener("click", (e) => {
     e.preventDefault();
